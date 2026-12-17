@@ -1,0 +1,9 @@
+# Scripted widget mapping sample.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: in_game/gui/scripted_widgets/zz_mymod_windows.txt
+# Encoding: UTF-8 with BOM.
+# Left side: path from in_game/ to the GUI file.
+# Right side: window name inside that GUI file.
+# The wiki shows spaces around = in the mapping. Verify the exact syntax in script_docs if the window does not load.
+
+gui/zz_mymod_windows.gui = zz_mymod_window

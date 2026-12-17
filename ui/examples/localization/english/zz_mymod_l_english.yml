@@ -1,0 +1,42 @@
+# Localization sample.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: in_game/localization/english/zz_mymod_l_english.yml
+# Encoding: UTF-8 with BOM.
+# Filename must end with _l_english.yml.
+
+l_english:
+ # Window and button text.
+ zz_mymod_window_title: "Our Window"
+ zz_mymod_window_desc: "A custom window for our mod."
+ zz_mymod_button_confirm: "Confirm"
+ zz_mymod_button_tooltip: "Confirm the choice."
+
+ # Formatting and icon examples.
+ zz_mymod_gold_hint: "Cost: @gold! 25"
+ zz_mymod_warning: "#R This choice cannot be undone.#!"
+ zz_mymod_reused: "$zz_mymod_window_title$"
+
+ # Data function and custom localization examples.
+ zz_mymod_ruler_line: "Our ruler governs from the [ROOT.GetCountry.Custom('zz_mymod_ruler_residence')]."
+ zz_mymod_name_line: "[GetName]"
+ zz_mymod_variable_line: "[SCOPE.GetLocalVariable('zz_mymod_value').GetValue]"
+
+ # Custom localization keys used by zz_mymod_ruler_residence.
+ zz_mymod_royal_palace: "royal palace"
+ zz_mymod_civic_palace: "civic palace"
+ zz_mymod_seaside_palace: "seaside palace"
+ zz_mymod_palace: "palace"
+
+ # Event and action keys used by the examples.
+ zz_mymod_events.1.title: "A Royal Request"
+ zz_mymod_events.1.desc: "Our court has received a request."
+ zz_mymod_events.1.a: "Grant the request."
+ zz_mymod_events.1.b: "Refuse."
+ zz_mymod_fund_army_action: "Fund the Army"
+ zz_mymod_fund_army_action_desc: "Spend gold to improve army tradition."
+
+ # Modifier keys.
+ STATIC_MODIFIER_NAME_zz_mymod_golden_age: "Golden Age"
+ STATIC_MODIFIER_DESC_zz_mymod_golden_age: "A period of confidence and growth."
+ AUTO_MODIFIER_NAME_zz_mymod_war_exhaustion_impact: "War Exhaustion Impact"
+ AUTO_MODIFIER_DESC_zz_mymod_war_exhaustion_impact: "War exhaustion reduces morale."

@@ -1,0 +1,31 @@
+# Scripted GUI definition sample.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: in_game/common/scripted_guis/zz_mymod_scripted_guis.txt
+# Encoding: UTF-8 with BOM.
+# Scope: country. Confirm all fields in script_docs for the target patch.
+
+zz_mymod_scripted_gui = {
+    scope = country
+
+    # Visible for player countries.
+    is_shown = {
+        is_ai = no
+    }
+
+    # Clickable when the country has enough gold.
+    is_valid = {
+        gold >= zz_mymod_treasury_threshold
+    }
+
+    # Runs on click.
+    effect = {
+        add_prestige = 5
+    }
+
+    # AI settings. Set ai_chance to 0 to keep the AI from using it.
+    ai_is_valid = {
+        always = no
+    }
+    ai_chance = 0
+    ai_frequency = 12
+}

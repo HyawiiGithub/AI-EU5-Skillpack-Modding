@@ -1,0 +1,43 @@
+# Custom localization sample.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: in_game/common/customizable_localization/zz_mymod_custom_loc.txt
+# Encoding: UTF-8 with BOM.
+# Scope: country. All triggers below are Country-scope triggers.
+
+zz_mymod_ruler_residence = {
+    type = country
+    random_valid = no
+
+    # First valid entry wins when random_valid = no.
+    text = {
+        trigger = {
+            has_heir = yes
+        }
+        localization_key = zz_mymod_royal_palace
+    }
+
+    text = {
+        trigger = {
+            legitimacy >= 50
+        }
+        localization_key = zz_mymod_civic_palace
+    }
+
+    text = {
+        trigger = {
+            any_owned_location = {
+                is_coastal = yes
+            }
+        }
+        localization_key = zz_mymod_seaside_palace
+    }
+
+    # Fallback is used when no other entry is valid.
+    text = {
+        trigger = {
+            always = no
+        }
+        fallback = yes
+        localization_key = zz_mymod_palace
+    }
+}

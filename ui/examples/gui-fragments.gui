@@ -1,0 +1,105 @@
+# GUI sample fragments.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: in_game/gui/zz_mymod_windows.gui
+# Encoding: UTF-8 with BOM.
+# Window name: zz_mymod_window.
+# Scripted widget mapping: gui/zz_mymod_windows.gui = zz_mymod_window
+
+# Tooltip template. Confirm the ContextualTooltipType fields in script_docs.
+template zz_mymod_tooltip_template {
+    ContextualTooltipType = {
+        blockoverride "title_text" {
+            text = "zz_mymod_window_title"
+        }
+    }
+}
+
+# Reusable button type.
+types zz_mymod_types {
+    type zz_mymod_button = button_default {
+        size = { 120 32 }
+        text = "zz_mymod_button_confirm"
+        onclick = "[GetVariableSystem.Toggle('zz_mymod_window_open')]"
+        tooltipwidget = {
+            using = zz_mymod_tooltip_template
+        }
+    }
+}
+
+# Main window. The visible property is bound to the toggle variable.
+window = {
+    name = "zz_mymod_window"
+    parentanchor = center
+    size = { 100% 100% }
+    alwaystransparent = yes
+    visible = "[GetVariableSystem.Exists('zz_mymod_window_open')]"
+
+    vbox = {
+        parentanchor = center
+        size = { 420 260 }
+        margin = { 10 10 }
+
+        text_single = {
+            name = "zz_mymod_title"
+            text = "zz_mymod_window_title"
+        }
+
+        zz_mymod_button = {}
+
+        # Progress bar. Values come from country variables.
+        progressbar = {
+            size = { 400 14 }
+            using = progress_bar_blue_grey_alt
+            min = 0
+            max = "[FixedPointToFloat(Country.MakeScope.Var('zz_mymod_progress_max').GetValue)]"
+            value = "[FixedPointToFloat(Country.MakeScope.Var('zz_mymod_progress').GetValue)]"
+            noprogresstexture = "gfx/interface/progressbars/progress_gray_bg.dds"
+            block "progress_setup" {}
+            tooltipwidget = {
+                using = zz_mymod_tooltip_template
+            }
+        }
+
+        # Close button. Override close_onclick to toggle the window variable.
+        widget = {
+            parentanchor = right
+            position = { 0 130 }
+            size = { 40 40 }
+
+            ui_direction_button_holder_right = {}
+
+            button_close_alt = {
+                blockoverride "close_onclick" {
+                    onclick = "[GetVariableSystem.Toggle('zz_mymod_window_open')]"
+                }
+            }
+        }
+    }
+}
+
+# Generic action button. The action must exist in common/generic_actions.
+card_header_action_button_04 = {
+    size = { 80 40 }
+    actor = "[Player]"
+    parameter = {
+        parameter_name = "target"
+        parameter_value = "[Country]"
+    }
+    left_click_and_hold_action = {
+        action_name = "zz_mymod_fund_army_action"
+    }
+    tooltipwidget = {
+        using = zz_mymod_tooltip_template
+    }
+}
+
+# Scripted GUI button. The scripted GUI must exist in common/scripted_guis.
+button = {
+    using = default_button
+    size = { 100% 100% }
+    text = "zz_mymod_button_confirm"
+    onclick = "[GetScriptedGui('zz_mymod_scripted_gui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    visible = "[GetScriptedGui('zz_mymod_scripted_gui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    enabled = "[GetScriptedGui('zz_mymod_scripted_gui').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+    tooltip = "zz_mymod_button_tooltip"
+}
