@@ -44,12 +44,12 @@ zz_mymod_reward = {
 }
 
 # Iterator value. random_ is not allowed in script values.
-zz_mymod_owned_location_ratio = {
+zz_mymod_owned_location_scaled = {
     value = 0
     every_owned_location = {
         add = 1
     }
-    divide = num_locations
+    divide = 10
 }
 
 # AI weight with a description key.
@@ -115,7 +115,7 @@ l_english:
 - Script values support at most 5 decimal places.
 - A script value is calculated in the scope where it is called. Use a scope link when the formula must read a specific object.
 - `every_` and `ordered_` iterators are allowed. `random_` is not allowed.
-- The iterator example divides by `num_locations`. Make sure the country has at least one location before the value is used.
+- The iterator example divides by a constant. Use a confirmed value or a constant as the divisor.
 - `@` values are file-local constants. They cannot read game state.
 - `desc = loc_key` adds a description to the tooltip.
 - To show a script value in localization, confirm the exact function form in `script_docs`. The pack mentions `Scope.ScriptValue('name')` and `ShowNamedValue('name')` as candidates.
