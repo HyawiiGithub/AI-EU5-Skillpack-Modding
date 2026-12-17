@@ -53,6 +53,7 @@ Use this protocol when the game updates. Do not carry old counts or old API name
 - [ ] `gameplay`: update events, on_actions, missions, situations, disasters, actions, and buildings.
 - [ ] `starter`: update the starter mod files and metadata.
 - [ ] `patches`: update the baseline, changelog, and count tool.
+- [ ] `vanilla`: copy the new game files and run `tools/build_vanilla_indexes.py` to refresh `VANILLA-INDEX.md`, `VANILLA-EVENTS-INDEX.md`, and `VANILLA-GUI-INDEX.md`.
 
 ## Step 6: Update the changelog
 

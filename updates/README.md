@@ -14,6 +14,7 @@ This folder tracks the game patch baseline, the update procedure, count verifica
 | "Write a changelog entry" | `updates/changelog-template.md` |
 | "How should the pack be versioned?" | `updates/versioning.md` |
 | "Run the count tool" | `tools/count_surfaces.py` |
+| "Update the vanilla indexes" | `tools/build_vanilla_indexes.py` |
 
 ## Current baseline
 

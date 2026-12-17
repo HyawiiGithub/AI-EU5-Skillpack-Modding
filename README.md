@@ -14,7 +14,8 @@ You are on the `patches` branch. This branch contains the full core pack from `m
 2. Open `updates/README.md` to pick the guide for the request.
 3. Use `updates/patch-update-protocol.md` when the game updates.
 4. Use `tools/count_surfaces.py` to check the current counts.
-5. Update the baseline and every affected reference file.
+5. Use `tools/build_vanilla_indexes.py` to refresh the vanilla branch indexes.
+6. Update the baseline and every affected reference file.
 
 ## What this branch adds
 
@@ -27,6 +28,7 @@ You are on the `patches` branch. This branch contains the full core pack from `m
 | `updates/changelog-template.md` | Changelog template and 1.4.10 example |
 | `updates/versioning.md` | Pack versioning and branch versioning |
 | `tools/count_surfaces.py` | Fetches the wiki rows data and prints counts |
+| `tools/build_vanilla_indexes.py` | Regenerates the vanilla branch index files from a game install |
 | `.github/workflows/count-surfaces.yml` | Runs the count check on pushes and pull requests |
 
 ## Paste this into your AI model
