@@ -39,25 +39,25 @@ Counts include only the text files copied to this branch. Binary files and `gfx/
 
 `game/in_game/events/` has 16 subfolders and 373 files, including 28 files directly in `events/`.
 
-| Subfolder | Files |
-| --- | --- |
-| `ai_area_conqest_events/` | 1 |
-| `character/` | 8 |
-| `colonization/` | 6 |
-| `culture/` | 9 |
-| `debug/` | 3 |
-| `DHE/` | 160 |
-| `diplomacy/` | 7 |
-| `disaster/` | 38 |
-| `economy/` | 11 |
-| `estates/` | 6 |
-| `expeditions/` | 13 |
-| `exploration/` | 2 |
-| `government/` | 20 |
-| `missionevents/` | 3 |
-| `religion/` | 33 |
-| `situations/` | 25 |
-| `files directly in events/` | 28 |
+| Subfolder | Files | Description |
+| --- | --- | --- |
+| `ai_area_conqest_events/` | 1 | Hidden events for AI area conquest |
+| `character/` | 8 | Character, artist, consort, and court events |
+| `colonization/` | 6 | Colonization, charters, and colonial policy events |
+| `culture/` | 9 | Culture and cultural flavor events |
+| `debug/` | 3 | Debug and QA helper events |
+| `DHE/` | 160 | Country flavor events |
+| `diplomacy/` | 7 | Diplomacy, espionage, and subject events |
+| `disaster/` | 38 | Disaster and crisis events |
+| `economy/` | 11 | Economy, trade, and building events |
+| `estates/` | 6 | Estate and estate character events |
+| `expeditions/` | 13 | Expedition, embassy, and survey events |
+| `exploration/` | 2 | Monthly exploration and success events |
+| `government/` | 20 | Government, law, and election events |
+| `missionevents/` | 3 | Mission and colonial exploration events |
+| `religion/` | 33 | Religion and denomination events |
+| `situations/` | 25 | Situation and disaster event chains |
+| `files directly in events/` | 28 | Root event files for ages, wars, and institutions |
 
 Total: 16 subfolders, 28 root files, 373 files.
 

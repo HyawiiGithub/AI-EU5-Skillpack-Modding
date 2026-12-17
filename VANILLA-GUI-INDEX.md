@@ -33,15 +33,15 @@ Counts include only the text files copied to this branch. Binary files and `gfx/
 
 `game/in_game/gui/` has 6 subfolders and 430 files, including 180 files directly in `gui/`.
 
-| Subfolder | Files |
-| --- | --- |
-| `attribute_columns/` | 48 |
-| `filters/` | 18 |
-| `panels/` | 126 |
-| `select_interaction_cards/` | 5 |
-| `shared/` | 52 |
-| `sort_keys/` | 1 |
-| `files directly in gui/` | 180 |
+| Subfolder | Files | Description |
+| --- | --- | --- |
+| `attribute_columns/` | 48 | GUI attribute columns for lists and tables |
+| `filters/` | 18 | List filter definitions for game data |
+| `panels/` | 126 | Main GUI panel definitions |
+| `select_interaction_cards/` | 5 | Select interaction cards for government, industry, location, and unit |
+| `shared/` | 52 | Shared GUI files for buttons, cards, and tooltips |
+| `sort_keys/` | 1 | Sort key definitions for GUI lists |
+| `files directly in gui/` | 180 | Root GUI files for major views and panels |
 
 Total: 6 subfolders, 180 root files, 430 files.
 
