@@ -1,0 +1,19 @@
+# Modifier localization sample.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: in_game/localization/english/zz_mymod_l_english.yml
+# Encoding: UTF-8 with BOM.
+# Filename must end with _l_english.yml.
+
+l_english:
+ # Static modifier keys.
+ STATIC_MODIFIER_NAME_zz_mymod_golden_age: "Golden Age"
+ STATIC_MODIFIER_DESC_zz_mymod_golden_age: "A period of confidence and growth."
+
+ # Auto modifier keys.
+ AUTO_MODIFIER_NAME_zz_mymod_war_exhaustion_impact: "War Exhaustion Impact"
+ AUTO_MODIFIER_DESC_zz_mymod_war_exhaustion_impact: "War exhaustion reduces morale."
+ AUTO_MODIFIER_NAME_zz_mymod_io_war_exhaustion_impact: "IO War Exhaustion Impact"
+ AUTO_MODIFIER_DESC_zz_mymod_io_war_exhaustion_impact: "War exhaustion reduces IO morale."
+
+ # Script value description key.
+ zz_mymod_ai_weight_rich: "The treasury is full."

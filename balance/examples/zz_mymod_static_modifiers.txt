@@ -1,0 +1,13 @@
+# Static modifier sample.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: main_menu/common/static_modifiers/zz_mymod_static_modifiers.txt
+# Encoding: UTF-8 with BOM.
+# Do not remove static modifiers that the game code uses as hooks.
+
+zz_mymod_golden_age = {
+    game_data = {
+        category = country
+    }
+    country_cabinet_efficiency = 0.1
+    auto_conquer_at_war = yes
+}

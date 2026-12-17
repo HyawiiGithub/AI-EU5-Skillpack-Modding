@@ -1,0 +1,16 @@
+# Define override sample.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: loading_screen/common/defines/zz_mymod_defines.txt
+# Encoding: UTF-8 with BOM.
+# Defines use single-value replacement. Document every override in the mod README.
+# Prefer script values and modifiers before changing a define.
+
+NCountry = {
+    # Base game 8. Number of top countries that gain score.
+    COUNTRIES_GETTING_SCORE = 12
+}
+
+NDiplomacy = {
+    # Base game 60. Months before a call for peace is considered.
+    CALL_FOR_PEACE_THRESHOLD_MONTHS = 120
+}

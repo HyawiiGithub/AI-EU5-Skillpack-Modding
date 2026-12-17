@@ -1,0 +1,96 @@
+# Script value sample.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: main_menu/common/script_values/zz_mymod_values.txt
+# Encoding: UTF-8 with BOM.
+# Do not override base game script values. Use the zz_mymod_ prefix.
+
+# File-local constants. They cannot read game state.
+@zz_mymod_base_cost = 100
+@zz_mymod_cost_multiplier = 1.5
+
+# Simple named values.
+zz_mymod_treasury_threshold = 200
+zz_mymod_treasury_prestige = 10
+
+# Cost that scales by age.
+zz_mymod_build_cost = {
+    value = @zz_mymod_base_cost
+    multiply = @zz_mymod_cost_multiplier
+    if = {
+        limit = {
+            current_year >= 1500
+        }
+        add = 50
+    }
+    if = {
+        limit = {
+            current_year >= 1600
+        }
+        add = 100
+    }
+}
+
+# Negative cost for add_gold.
+zz_mymod_cost = 50
+zz_mymod_cost_negative = {
+    value = 0
+    subtract = zz_mymod_cost
+}
+
+# Reward that scales with prestige.
+zz_mymod_prestige_reward = {
+    value = 5
+    add = {
+        value = prestige
+        divide = 10
+    }
+    max = 25
+}
+
+# Conditional reward.
+zz_mymod_reward = {
+    if = {
+        limit = {
+            prestige >= 67
+        }
+        value = 75
+    }
+    else_if = {
+        limit = {
+            prestige >= 33
+        }
+        value = 50
+    }
+    else = {
+        value = 25
+    }
+}
+
+# Iterator value. random_ is not allowed in script values.
+zz_mymod_owned_location_scaled = {
+    value = 0
+    every_owned_location = {
+        add = 1
+    }
+    divide = 10
+}
+
+# AI weight with a description key.
+zz_mymod_ai_weight = {
+    value = 10
+    if = {
+        limit = {
+            gold >= 500
+        }
+        add = {
+            desc = zz_mymod_ai_weight_rich
+            value = 20
+        }
+    }
+    if = {
+        limit = {
+            current_year >= 1500
+        }
+        multiply = 1.5
+    }
+}

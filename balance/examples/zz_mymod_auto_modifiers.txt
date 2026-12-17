@@ -1,0 +1,20 @@
+# Auto modifier sample.
+# Patch: EU5 1.4.10 (build 27086590).
+# Path: in_game/common/auto_modifiers/zz_mymod_auto_modifiers.txt
+# Encoding: UTF-8 with BOM.
+# Auto modifiers scale with a game value.
+# limit has empirical restrictions. Use potential_trigger for full trigger support.
+
+zz_mymod_war_exhaustion_impact = {
+    scales_with = war_exhaustion
+    land_morale_modifier = -0.02
+    naval_morale_modifier = -0.02
+}
+
+zz_mymod_io_war_exhaustion_impact = {
+    type = international_organization
+    category = international_organization
+    scales_with = war_exhaustion
+    land_morale_modifier = -0.01
+    naval_morale_modifier = -0.01
+}
