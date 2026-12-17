@@ -194,7 +194,7 @@ zz_mymod_fund_army_action = {
         }
         if = {
             limit = {
-                is_ai = yes
+                scope:actor.is_ai = yes
             }
             multiply = 1.5
         }

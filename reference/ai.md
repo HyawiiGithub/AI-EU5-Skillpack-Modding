@@ -46,7 +46,7 @@ zz_mymod_fund_army_action = {
         }
         if = {
             limit = {
-                is_ai = yes
+                scope:actor.is_ai = yes
             }
             multiply = 1.5
         }
@@ -62,6 +62,7 @@ zz_mymod_fund_army_action = {
 - Use `ai_tick = monthly` for most strategic actions.
 - Use `ai_tick_frequency` to slow checks over time or speed them up in a later age.
 - `ai_will_do` is a weight, not a boolean. Return 0 to disable, positive values to encourage, and negative values to discourage where the action system supports it.
+- In `ai_will_do`, use `scope:actor` for actor checks, for example `scope:actor.is_ai = yes`.
 - Do not duplicate an action's select and effect flow in a monthly on_action helper. Prefer action-native AI.
 - Test AI behavior in a throwaway campaign with an AI country. A high weight does not prove the AI can afford or use the action.
 - There is also a trigger named `ai_will_do` (none/any) that reads the AI evaluation score of a generic action for a country. Confirm its syntax in `script_docs` before use.
