@@ -71,7 +71,7 @@ Defines use single-value replacement in `loading_screen/common/defines/`. See `r
 
 ### On actions
 
-On_actions allow appending `on_actions`, `events`, or `random_events`. You cannot replace `trigger` or `effect` without replacing the whole file. See `reference/on-actions.md`.
+On_actions allow appending a new `on_actions` block. The On_actions page says only a new `on_actions` block can be added to an existing on_action. You cannot replace `trigger` or `effect` without replacing the whole file. See `reference/on-actions.md`.
 
 ### Localization
 

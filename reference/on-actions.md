@@ -69,20 +69,11 @@ zz_mymod_monthly_country_pulse = {
 }
 ```
 
-You can also append events or random events:
-
-```paradox
-monthly_country_pulse = {
-    events = {
-        zz_mymod_events.10
-    }
-}
-```
-
 Rules:
 
 - Use a unique prefix for the new on_action name.
-- Only `on_actions`, `events`, and `random_events` can be appended to an existing on_action. You cannot replace `trigger` or `effect` without replacing the whole file.
+- The On_actions page says only a new `on_actions` block can be added to an existing on_action. Do not append `events` or `random_events` to a vanilla on_action unless `script_docs` confirms it for the target patch.
+- You cannot replace `trigger` or `effect` without replacing the whole file.
 - The `effect` block and fired events run concurrently. Scopes or local variables set in the `effect` block do not carry into an event fired by the same on_action.
 - Delays are supported. An event with a delay must be valid when the on_action runs and when the delay ends.
 - Avoid fallback loops. A fallback loop can stop time from advancing.
@@ -92,16 +83,18 @@ Rules:
 The examples use `scope:target` as a placeholder for the optional scope listed on the on_action detail page. Confirm the exact scope name in `script_docs` before use. Guard optional scopes from the on_action.
 
 ```paradox
+# The Paradox Wiki lists on_exploration_success as root = country,
+# scope:target = area, scope:actor = character. Confirm in script_docs.
 zz_mymod_on_exploration_success = {
     trigger = {
         exists = scope:target
     }
     effect = {
         scope:target ?= {
-            add_location_modifier = {
-                name = zz_mymod_exploration_bonus
-                years = 1
-            }
+            save_scope_as = zz_mymod_explored_area
+        }
+        scope:actor ?= {
+            save_scope_as = zz_mymod_explorer
         }
     }
 }
@@ -128,6 +121,10 @@ Rules:
 - Do not assume a scope from the on_action page is present. The page lists the scope contract; optional scopes can still be null.
 - For a none/any on_action, re-scope to a country or character before calling scoped triggers or effects.
 
+## Scope conflicts
+
+The 1.4.10 EU5 Wiki expected-scope groups and the Paradox Wiki scope lists can differ. For example, the 1.4.10 wiki lists `on_character_death` as none/any, while the Paradox Wiki lists root = country and `scope:target` = character. The 1.4.10 wiki lists `on_annex` as none/any, while the Paradox Wiki lists root = country doing the annexing and `scope:target` = country being annexed. Check the detail page and `script_docs` for the target patch before assuming a root scope.
+
 ## On_action effects and events
 
 An on_action can contain:
@@ -143,7 +140,7 @@ An on_action can contain:
 - `fallback`: on_action called if nothing else fires.
 - `weight_multiplier`: weight adjustment for random lists.
 
-Use `delay = { days = N }`, `delay = { months = N }`, or `delay = { years = N }` to delay later entries.
+Use `delay = { days = N }`, `delay = { months = N }`, or `delay = { years = N }` to delay later entries. The On_actions page shows that an on_action can also be called with `trigger_event_non_silently = { on_action = on_action_name }` and the silent form. Confirm the exact form in `script_docs`.
 
 ## Anti-patterns
 

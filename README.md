@@ -211,7 +211,7 @@ Rules:
 - `INJECT:` does not work for scripted triggers or scripted effects. It overwrites them.
 - Events with the same ID: the first loaded event wins.
 - GUI `type` and `template` definitions: the last loaded mod wins, based on playlist position.
-- On_actions: append with `on_actions = { ... }`, `events = { ... }`, or `random_events = { ... }`. You cannot replace `trigger` or `effect` without replacing the whole file.
+- On_actions: append with `on_actions = { ... }`. The On_actions page says only a new `on_actions` block can be added to an existing on_action. You cannot replace `trigger` or `effect` without replacing the whole file.
 - Defines: override single values by category in `loading_screen/common/defines/`.
 - Localization: later loaded keys do not overwrite earlier keys. Use the `replace` folder to overwrite single keys.
 - Game objects load in definition order. File order affects visual ordering in screens.

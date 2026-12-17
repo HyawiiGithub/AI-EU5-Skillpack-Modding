@@ -135,15 +135,15 @@ zz_mymod_owned_location_count_value = {
 }
 ```
 
-Put operators inside or outside the iterator block on purpose. To average a value, divide outside the iterator.
+Put operators inside or outside the iterator block on purpose. To scale a total, divide outside the iterator with a confirmed value or a constant.
 
 ```paradox
-zz_mymod_owned_location_ratio = {
+zz_mymod_owned_location_scaled = {
     value = 0
     every_owned_location = {
         add = 1
     }
-    divide = num_locations
+    divide = 10
 }
 ```
 

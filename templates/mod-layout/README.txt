@@ -16,7 +16,7 @@ MyMod/
     thumbnail.png              optional, under 1 MB, 512x512 recommended
   in_game/
     common/
-      on_actions/              append on_actions, events, random_events
+      on_actions/              append a new on_actions block
       scripted_triggers/       UTF-8 BOM
       scripted_effects/        UTF-8 BOM
       script_values/           named tuning values

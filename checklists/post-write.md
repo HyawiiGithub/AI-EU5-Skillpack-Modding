@@ -59,7 +59,7 @@ Run this checklist after writing files and before reporting. Check every file, n
 - [ ] Every subscribed on_action exists on the linked page or in `script_docs`.
 - [ ] Every subscribed on_action has the expected scope used by the new trigger and effect.
 - [ ] A none/any on_action does not use Country triggers without re-scoping.
-- [ ] The subscription uses `on_actions = { ... }`, `events = { ... }`, or `random_events = { ... }`.
+- [ ] The subscription uses `on_actions = { ... }`.
 - [ ] No base game on_action file is replaced.
 - [ ] No variable or scope is expected to carry from an on_action `effect` block into a fired event.
 - [ ] No fallback loop can stop time from advancing.
