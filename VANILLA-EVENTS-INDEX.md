@@ -61,4 +61,39 @@ Counts include only the text files copied to this branch. Binary files and `gfx/
 
 Total: 16 subfolders, 28 root files, 373 files.
 
+## Root files in `events/`
+
+These 28 files are directly in `game/in_game/events/`.
+
+| File |
+| --- |
+| `ages.txt` |
+| `civil_war.txt` |
+| `colonial_federation_events.txt` |
+| `combat.txt` |
+| `earthquake_events.txt` |
+| `flavor_iberian_union.txt` |
+| `free_cities.txt` |
+| `government_reforms.txt` |
+| `hre.txt` |
+| `imperial_circles_events.txt` |
+| `imperial_examination_events.txt` |
+| `innovativeness_events.txt` |
+| `institution_events.txt` |
+| `jurchen_confederation_events.txt` |
+| `king_in_prussia.txt` |
+| `legatusnatus.txt` |
+| `mercs.txt` |
+| `pirate_events.txt` |
+| `primasgermaniae.txt` |
+| `privilege_events.txt` |
+| `random_event.txt` |
+| `readme.txt` |
+| `rebels.txt` |
+| `russian_principality_events.txt` |
+| `sailor_event.txt` |
+| `thalassocracy_events.txt` |
+| `volcano_events.txt` |
+| `wokou_events.txt` |
+
 Orientation: 16 subfolders and 373 files in `game/in_game/events` for v1.4.10. Confirm names against `script_docs` for the target patch.
