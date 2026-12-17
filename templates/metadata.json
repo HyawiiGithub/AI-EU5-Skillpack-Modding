@@ -1,0 +1,14 @@
+{
+  "name": "My Mod",
+  "id": "my_mod",
+  "version": "1.0.0",
+  "supported_game_version": "1.4.*",
+  "short_description": "A short description of what this mod changes.",
+  "tags": [
+    "Balance"
+  ],
+  "relationships": [],
+  "game_custom_data": {
+    "replace_paths": []
+  }
+}
