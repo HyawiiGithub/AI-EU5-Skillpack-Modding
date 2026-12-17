@@ -1,4 +1,4 @@
-# Static modifier sample.
+﻿# Static modifier sample.
 # Patch: EU5 1.4.10 (build 27086590).
 # Path: main_menu/common/static_modifiers/zz_mymod_static_modifiers.txt
 # Encoding: UTF-8 with BOM.

@@ -1,4 +1,4 @@
-# Script value sample.
+﻿# Script value sample.
 # Patch: EU5 1.4.10 (build 27086590).
 # Path: main_menu/common/script_values/zz_mymod_values.txt
 # Encoding: UTF-8 with BOM.
