@@ -1,0 +1,15 @@
+﻿# Starter script value file.
+# Patch: EU5 1.4.10 (build 27086590).
+# Encoding: UTF-8 with BOM.
+# Do not override base game script values. Use the zz_mymod_ prefix.
+
+zz_mymod_treasury_threshold = 200
+zz_mymod_treasury_reward = 25
+zz_mymod_treasury_prestige = 10
+
+zz_mymod_fund_army_cost = 50
+zz_mymod_fund_army_cost_negative = {
+    value = 0
+    subtract = zz_mymod_fund_army_cost
+}
+zz_mymod_fund_army_tradition = 5

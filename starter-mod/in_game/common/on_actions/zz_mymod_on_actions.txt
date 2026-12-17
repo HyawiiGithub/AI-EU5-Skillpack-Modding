@@ -1,0 +1,28 @@
+﻿# Starter on_action file.
+# Patch: EU5 1.4.10 (build 27086590).
+# Encoding: UTF-8 with BOM.
+# Append a new on_actions block to the vanilla monthly country pulse.
+# Do not replace the vanilla on_action file.
+
+monthly_country_pulse = {
+    on_actions = {
+        zz_mymod_monthly_country_pulse
+    }
+}
+
+zz_mymod_monthly_country_pulse = {
+    # monthly_country_pulse has Country expected scope.
+    trigger = {
+        is_ai = no
+        current_year >= 1400
+    }
+
+    effect = {
+        if = {
+            limit = {
+                gold >= zz_mymod_treasury_threshold
+            }
+            add_prestige = 1
+        }
+    }
+}

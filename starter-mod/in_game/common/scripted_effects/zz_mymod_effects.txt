@@ -1,0 +1,9 @@
+﻿# Starter scripted effect file.
+# Patch: EU5 1.4.10 (build 27086590).
+# Encoding: UTF-8 with BOM.
+# Entry scope: Country.
+
+zz_mymod_reward_effect = {
+    add_gold = zz_mymod_treasury_reward
+    add_prestige = zz_mymod_treasury_prestige
+}

@@ -1,0 +1,14 @@
+{
+  "name": "My Mod",
+  "id": "my_mod",
+  "version": "1.0.0",
+  "supported_game_version": "1.4.*",
+  "short_description": "A starter mod for Europa Universalis V.",
+  "tags": [
+    "Balance"
+  ],
+  "relationships": [],
+  "game_custom_data": {
+    "replace_paths": []
+  }
+}

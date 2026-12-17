@@ -1,0 +1,24 @@
+﻿# Starter custom localization file.
+# Patch: EU5 1.4.10 (build 27086590).
+# Encoding: UTF-8 with BOM.
+# Scope: country. All triggers below are Country-scope triggers.
+
+zz_mymod_ruler_residence = {
+    type = country
+    random_valid = no
+
+    text = {
+        trigger = {
+            has_heir = yes
+        }
+        localization_key = zz_mymod_royal_palace
+    }
+
+    text = {
+        trigger = {
+            always = no
+        }
+        fallback = yes
+        localization_key = zz_mymod_palace
+    }
+}

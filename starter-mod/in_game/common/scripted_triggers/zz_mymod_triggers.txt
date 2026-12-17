@@ -1,0 +1,8 @@
+﻿# Starter scripted trigger file.
+# Patch: EU5 1.4.10 (build 27086590).
+# Encoding: UTF-8 with BOM.
+# Entry scope: Country.
+
+zz_mymod_has_treasury_trigger = {
+    gold >= zz_mymod_treasury_threshold
+}

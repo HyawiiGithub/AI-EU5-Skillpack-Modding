@@ -1,0 +1,50 @@
+﻿# Starter generic action file.
+# Patch: EU5 1.4.10 (build 27086590).
+# Encoding: UTF-8 with BOM.
+# Localization keys: zz_mymod_fund_army_action and zz_mymod_fund_army_action_desc.
+# A message key such as PERFORM_zz_mymod_fund_army_action_ACTION is also needed.
+# Confirm the message setup in script_docs.
+
+zz_mymod_fund_army_action = {
+    type = owncountry
+
+    potential = {
+        current_year >= 1400
+    }
+
+    allow = {
+        gold >= zz_mymod_fund_army_cost
+    }
+
+    effect = {
+        add_gold = zz_mymod_fund_army_cost_negative
+        add_army_tradition = zz_mymod_fund_army_tradition
+    }
+
+    ai_prerequisite = {
+        current_year >= 1400
+        gold >= zz_mymod_fund_army_cost
+    }
+
+    ai_tick = monthly
+
+    ai_tick_frequency = {
+        value = 12
+        if = {
+            limit = {
+                current_year >= 1500
+            }
+            value = 1
+        }
+    }
+
+    ai_will_do = {
+        value = 10
+        if = {
+            limit = {
+                scope:actor.is_ai = yes
+            }
+            multiply = 1.5
+        }
+    }
+}

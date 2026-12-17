@@ -1,0 +1,29 @@
+﻿# Starter event file.
+# Patch: EU5 1.4.10 (build 27086590).
+# Encoding: UTF-8 with BOM.
+# Event ID form: namespace.integer. Integer must be greater than 0 and less than 10000.
+
+namespace = zz_mymod_events
+
+zz_mymod_events.1 = {
+    type = country_event
+    title = zz_mymod_events.1.title
+    desc = zz_mymod_events.1.desc
+
+    trigger = {
+        is_ai = no
+        current_year >= 1400
+        zz_mymod_has_treasury_trigger = yes
+    }
+
+    immediate = {
+        capital ?= {
+            save_scope_as = zz_mymod_capital
+        }
+    }
+
+    option = {
+        name = zz_mymod_events.1.a
+        zz_mymod_reward_effect = yes
+    }
+}
