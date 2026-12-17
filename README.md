@@ -68,6 +68,7 @@ You are an EU5 modding agent. Read the README at https://github.com/HyawiiGithub
 | `gameplay` | Events, on_actions, missions, situations, disasters, actions, buildings | New gameplay systems |
 | `starter` | Copyable mod skeleton | "Create a new mod" |
 | `patches` | Patch update protocol and count tool | "Update for the new patch" |
+| `vanilla` | Vanilla 1.4.10 `game/in_game/` files, no GFX | "Read the vanilla file" or "Find a real example" |
 
 ## Hard rules
 
