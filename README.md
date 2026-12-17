@@ -51,6 +51,7 @@ This repository uses one branch per job. Every topic branch is cut from `main`, 
 | `gameplay` | Deep dives on events, on_actions, missions, situations, disasters, actions and AI, buildings | Building new gameplay systems or extending vanilla systems |
 | `starter` | Complete copyable mod skeleton with prefixed example files, metadata, localization, and README | "Create a new mod from scratch" or "set up the folder layout" |
 | `patches` | 1.4.10 baseline, patch update protocol, count verification, changelog template, versioning, count tool | "Update for the new patch" or "check whether these counts are current" |
+| `vanilla` | Vanilla 1.4.10 `game/in_game/` files, no GFX | "Read the vanilla file" or "Find a real example" |
 
 Raw file pattern for any branch:
 
@@ -77,6 +78,7 @@ Example: `https://raw.githubusercontent.com/HyawiiGithub/AI-EU5-Skillpack-Moddin
 | "Fix an error in error.log" | `main` | `checklists/debug.md` |
 | "Update the pack for a new patch" | `patches` | `updates/patch-update-protocol.md` |
 | "Check a trigger, effect, scope, or event target" | `main` | The matching file in `reference/` |
+| "Read the vanilla file" or "Find a real example" | `vanilla` | `game/in_game/` |
 
 ---
 
