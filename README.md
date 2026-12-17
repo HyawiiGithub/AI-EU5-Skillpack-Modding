@@ -11,7 +11,7 @@ You are on the `vanilla` branch. This branch contains the full core pack from `m
 ## Start here
 
 1. Read `SKILL.md` for the workflow and hard rules.
-2. Use `VANILLA-INDEX.md`, `VANILLA-EVENTS-INDEX.md`, and `VANILLA-GUI-INDEX.md` with `game/in_game/` as the vanilla reference for field names, block shapes, and load order.
+2. Use `VANILLA-INDEX.md`, `VANILLA-EVENTS-INDEX.md`, and `VANILLA-GUI-INDEX.md` for the main script folders. Use `VANILLA-SETUP-INDEX.md`, `VANILLA-MAP-DATA-INDEX.md`, `VANILLA-LOCALIZATION-INDEX.md`, `VANILLA-CONTENT-SOURCE-INDEX.md`, and `VANILLA-FONTS-INDEX.md` for the remaining folders. Use `game/in_game/` as the vanilla reference for field names, block shapes, and load order.
 3. Do not copy whole vanilla files into a mod. Use `REPLACE:` or `INJECT:` and only the keys you need.
 4. Confirm every API name against `script_docs` for the target patch before writing script.
 5. Run `checklists/pre-flight.md` and `checklists/post-write.md` before reporting.
@@ -25,6 +25,11 @@ The branch contains 2,906 vanilla text files, about 43 MB.
 | `VANILLA-INDEX.md` | 1 | Index of all `game/in_game/common/` subfolders with file counts |
 | `VANILLA-EVENTS-INDEX.md` | 1 | Index of all `game/in_game/events/` subfolders with file counts |
 | `VANILLA-GUI-INDEX.md` | 1 | Index of all `game/in_game/gui/` subfolders with file counts |
+| `VANILLA-SETUP-INDEX.md` | 1 | Index of all `game/in_game/setup/` files |
+| `VANILLA-MAP-DATA-INDEX.md` | 1 | Index of all `game/in_game/map_data/` files |
+| `VANILLA-LOCALIZATION-INDEX.md` | 1 | Index of all `game/in_game/localization/` files |
+| `VANILLA-CONTENT-SOURCE-INDEX.md` | 1 | Index of all `game/in_game/content_source/` files |
+| `VANILLA-FONTS-INDEX.md` | 1 | Index of all `game/in_game/fonts/` files |
 | `game/in_game/common/` | 2,034 | Vanilla script definitions: on_actions, scripted triggers and effects, script values, missions, situations, modifiers, actions, and more |
 | `game/in_game/events/` | 373 | Vanilla event scripts |
 | `game/in_game/gui/` | 430 | Vanilla GUI definitions |
