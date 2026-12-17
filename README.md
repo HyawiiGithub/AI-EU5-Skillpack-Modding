@@ -27,6 +27,7 @@ You are on the `patches` branch. This branch contains the full core pack from `m
 | `updates/changelog-template.md` | Changelog template and 1.4.10 example |
 | `updates/versioning.md` | Pack versioning and branch versioning |
 | `tools/count_surfaces.py` | Fetches the wiki rows data and prints counts |
+| `.github/workflows/count-surfaces.yml` | Runs the count check on pushes and pull requests |
 
 ## Paste this into your AI model
 

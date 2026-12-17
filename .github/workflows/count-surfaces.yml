@@ -1,0 +1,32 @@
+name: Count surfaces
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  count-surfaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Run count check
+        shell: bash
+        run: |
+          set -o pipefail
+          python tools/count_surfaces.py | tee count_surfaces.log
+          if grep -q "DIFF" count_surfaces.log; then
+            echo "Patch count drift detected. Compare the counts with the 1.4.10 baseline."
+            exit 1
+          fi

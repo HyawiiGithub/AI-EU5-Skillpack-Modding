@@ -62,6 +62,8 @@ python3 tools/count_surfaces.py
 
 The tool fetches the rows data for each surface, prints the counts, and compares them with the 1.4.10 baseline. It requires network access. If the wiki changes its feed format, update the parser.
 
+GitHub Actions runs this tool on pushes and pull requests through `.github/workflows/count-surfaces.yml`. The workflow fails when a count line shows `DIFF`.
+
 ## What to do if a count differs
 
 - Check the page footer for the build number.
