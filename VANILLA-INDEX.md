@@ -41,141 +41,141 @@ Counts include only the text files copied to this branch. Binary files and `gfx/
 
 `game/in_game/common/` has 133 subfolders and 2034 files.
 
-| Subfolder | Files |
-| --- | --- |
-| `advances/` | 227 |
-| `age/` | 1 |
-| `ai_diplochance/` | 2 |
-| `ai_personalities/` | 1 |
-| `ai_scripted_expansion_score/` | 3 |
-| `ai_scripted_expansion_target/` | 4 |
-| `alert_descriptions/` | 1 |
-| `area_preferences/` | 2 |
-| `artist_types/` | 2 |
-| `artist_work/` | 2 |
-| `attribute_columns/` | 69 |
-| `auto_modifiers/` | 10 |
-| `avatars/` | 2 |
-| `biases/` | 9 |
-| `building_categories/` | 1 |
-| `building_types/` | 46 |
-| `bureaucracies/` | 5 |
-| `cabinet_actions/` | 74 |
-| `casus_belli/` | 70 |
-| `character_interactions/` | 32 |
-| `child_educations/` | 3 |
-| `chivalric_orders/` | 4 |
-| `climates/` | 1 |
-| `colonial_charter_goals/` | 3 |
-| `country_description_categories/` | 2 |
-| `country_interactions/` | 94 |
-| `country_ranks/` | 2 |
-| `culture_groups/` | 2 |
-| `cultures/` | 53 |
-| `customizable_localization/` | 27 |
-| `death_reason/` | 3 |
-| `decision_categories/` | 1 |
-| `decisions/` | 23 |
-| `designated_heir_reason/` | 1 |
-| `diplomatic_costs/` | 2 |
-| `disasters/` | 39 |
-| `diseases/` | 9 |
-| `effect_localization/` | 39 |
-| `employment_systems/` | 2 |
-| `estate_privileges/` | 8 |
-| `estates/` | 1 |
-| `ethnicities/` | 54 |
-| `expedition_types/` | 14 |
-| `formable_countries/` | 2 |
-| `generic_action_ai_lists/` | 96 |
-| `generic_actions/` | 116 |
-| `genes/` | 11 |
-| `gods/` | 12 |
-| `goods/` | 6 |
-| `goods_demand/` | 8 |
-| `goods_demand_category/` | 1 |
-| `government_reforms/` | 7 |
-| `government_types/` | 2 |
-| `hegemons/` | 5 |
-| `heir_selections/` | 6 |
-| `historical_scores/` | 1 |
-| `holy_site_types/` | 2 |
-| `holy_sites/` | 17 |
-| `industry_types/` | 2 |
-| `institution/` | 7 |
-| `insults/` | 1 |
-| `international_organization_land_ownership_rules/` | 9 |
-| `international_organization_payments/` | 9 |
-| `international_organization_special_statuses/` | 13 |
-| `international_organizations/` | 35 |
-| `join_war_rules/` | 3 |
-| `language_families/` | 1 |
-| `languages/` | 53 |
-| `laws/` | 31 |
-| `levies/` | 9 |
-| `location_ranks/` | 2 |
-| `mission_task_defs/` | 1 |
-| `missions/` | 12 |
-| `movements/` | 5 |
-| `music_player_tracks/` | 2 |
-| `on_action/` | 28 |
-| `parliament_agendas/` | 10 |
-| `parliament_issues/` | 10 |
-| `parliament_types/` | 3 |
-| `peace_treaties/` | 56 |
-| `persistent_dna/` | 1 |
-| `policies/` | 1 |
-| `pop_types/` | 1 |
-| `prices/` | 10 |
-| `production_methods/` | 3 |
-| `rebel_demands/` | 2 |
-| `recruitment_method/` | 3 |
-| `regencies/` | 19 |
-| `religion_groups/` | 1 |
-| `religions/` | 29 |
-| `religious_aspects/` | 19 |
-| `religious_factions/` | 2 |
-| `religious_figures/` | 3 |
-| `religious_focuses/` | 2 |
-| `religious_order_callings/` | 4 |
-| `religious_order_types/` | 2 |
-| `religious_order_zeal_modifiers/` | 1 |
-| `religious_schools/` | 6 |
-| `resolutions/` | 25 |
-| `rival_criteria/` | 2 |
-| `road_types/` | 2 |
-| `script_values/` | 33 |
-| `scriptable_hints/` | 2 |
-| `scripted_country_names/` | 1 |
-| `scripted_diplomatic_objectives/` | 5 |
-| `scripted_effects/` | 25 |
-| `scripted_geography/` | 9 |
-| `scripted_guis/` | 2 |
-| `scripted_lists/` | 3 |
-| `scripted_modifiers/` | 1 |
-| `scripted_relations/` | 38 |
-| `scripted_rules/` | 1 |
-| `scripted_triggers/` | 32 |
-| `situations/` | 23 |
-| `societal_values/` | 1 |
-| `subject_military_stances/` | 2 |
-| `subject_types/` | 19 |
-| `tests/` | 6 |
-| `topography/` | 1 |
-| `town_rights/` | 12 |
-| `town_setups/` | 1 |
-| `trait_flavor/` | 1 |
-| `traits/` | 10 |
-| `trigger_localization/` | 47 |
-| `tutorial_lesson_chains/` | 2 |
-| `tutorial_lessons/` | 5 |
-| `unit_abilities/` | 18 |
-| `unit_categories/` | 11 |
-| `unit_families/` | 3 |
-| `unit_formation_preference/` | 3 |
-| `unit_types/` | 32 |
-| `vegetation/` | 1 |
-| `wargoals/` | 2 |
+| Subfolder | Files | Description |
+| --- | --- | --- |
+| `advances/` | 227 | Age advances and country unlock trees |
+| `age/` | 1 | Age definitions and age settings |
+| `ai_diplochance/` | 2 | AI diplomatic chance weights |
+| `ai_personalities/` | 1 | AI personality definitions and weights |
+| `ai_scripted_expansion_score/` | 3 | AI expansion score scripts for regions |
+| `ai_scripted_expansion_target/` | 4 | AI expansion target scripts for regions |
+| `alert_descriptions/` | 1 | Alert popup text and categories |
+| `area_preferences/` | 2 | Area preferences for conquest and exploration |
+| `artist_types/` | 2 | Artist types and their work settings |
+| `artist_work/` | 2 | Artist work definitions and effects |
+| `attribute_columns/` | 69 | Attribute columns for lists and UI tables |
+| `auto_modifiers/` | 10 | Automatic country, religion, and dynasty modifiers |
+| `avatars/` | 2 | Avatar definitions for religions and cultures |
+| `biases/` | 9 | Diplomatic opinion and trust biases |
+| `building_categories/` | 1 | Building category definitions |
+| `building_types/` | 46 | Building types, costs, and effects |
+| `bureaucracies/` | 5 | Bureaucracy types and their bonuses |
+| `cabinet_actions/` | 74 | Cabinet actions and their effects |
+| `casus_belli/` | 70 | Casus belli definitions and war goals |
+| `character_interactions/` | 32 | Character interactions and their effects |
+| `child_educations/` | 3 | Child education types and modifiers |
+| `chivalric_orders/` | 4 | Chivalric order definitions |
+| `climates/` | 1 | Climate definitions and modifiers |
+| `colonial_charter_goals/` | 3 | Goals for colonial charters |
+| `country_description_categories/` | 2 | Categories for country description text |
+| `country_interactions/` | 94 | Country interactions and diplomatic actions |
+| `country_ranks/` | 2 | Country rank definitions and bonuses |
+| `culture_groups/` | 2 | Culture group definitions |
+| `cultures/` | 53 | Culture definitions, traits, and modifiers |
+| `customizable_localization/` | 27 | Scope-dependent custom localization blocks |
+| `death_reason/` | 3 | Death reasons and life expectancy data |
+| `decision_categories/` | 1 | Decision category definitions |
+| `decisions/` | 23 | Country decisions and their effects |
+| `designated_heir_reason/` | 1 | Reasons for designated heirs |
+| `diplomatic_costs/` | 2 | Diplomatic action cost definitions |
+| `disasters/` | 39 | Disaster definitions, triggers, and effects |
+| `diseases/` | 9 | Disease definitions and spread data |
+| `effect_localization/` | 39 | Tooltip text for effects |
+| `employment_systems/` | 2 | Employment system definitions |
+| `estate_privileges/` | 8 | Estate privileges and their effects |
+| `estates/` | 1 | Estate definitions and settings |
+| `ethnicities/` | 54 | Ethnicity and portrait definitions |
+| `expedition_types/` | 14 | Expedition types and their rewards |
+| `formable_countries/` | 2 | Formable country definitions |
+| `generic_action_ai_lists/` | 96 | AI lists for generic actions |
+| `generic_actions/` | 116 | Generic actions and their effects |
+| `genes/` | 11 | Character gene and appearance definitions |
+| `gods/` | 12 | God definitions for religions |
+| `goods/` | 6 | Trade good definitions |
+| `goods_demand/` | 8 | Goods demand sources and weights |
+| `goods_demand_category/` | 1 | Goods demand category definitions |
+| `government_reforms/` | 7 | Government reforms and their effects |
+| `government_types/` | 2 | Government type definitions |
+| `hegemons/` | 5 | Hegemon definitions and bonuses |
+| `heir_selections/` | 6 | Heir selection rules for government types |
+| `historical_scores/` | 1 | Historical score definitions |
+| `holy_site_types/` | 2 | Holy site type definitions |
+| `holy_sites/` | 17 | Holy sites for religions |
+| `industry_types/` | 2 | Industry type definitions |
+| `institution/` | 7 | Institution definitions by age |
+| `insults/` | 1 | Insult lines for diplomacy |
+| `international_organization_land_ownership_rules/` | 9 | Land ownership rules for international organizations |
+| `international_organization_payments/` | 9 | Payment rules for international organizations |
+| `international_organization_special_statuses/` | 13 | Special statuses for international organizations |
+| `international_organizations/` | 35 | International organization definitions |
+| `join_war_rules/` | 3 | Rules for joining wars |
+| `language_families/` | 1 | Language family definitions |
+| `languages/` | 53 | Language definitions and dialects |
+| `laws/` | 31 | Law definitions and effects |
+| `levies/` | 9 | Levies by age and government |
+| `location_ranks/` | 2 | Location rank definitions |
+| `mission_task_defs/` | 1 | Mission task definitions |
+| `missions/` | 12 | Mission definitions and task chains |
+| `movements/` | 5 | Religious and cultural movements |
+| `music_player_tracks/` | 2 | Music player track definitions |
+| `on_action/` | 28 | On_action hooks and event pulses |
+| `parliament_agendas/` | 10 | Parliament agenda definitions |
+| `parliament_issues/` | 10 | Parliament issue definitions |
+| `parliament_types/` | 3 | Parliament type definitions |
+| `peace_treaties/` | 56 | Peace treaty terms and effects |
+| `persistent_dna/` | 1 | Persistent character DNA definitions |
+| `policies/` | 1 | Policy definitions and settings |
+| `pop_types/` | 1 | Population type definitions |
+| `prices/` | 10 | Price definitions for buildings, units, and actions |
+| `production_methods/` | 3 | Building production methods |
+| `rebel_demands/` | 2 | Rebel demand definitions |
+| `recruitment_method/` | 3 | Army and navy recruitment methods |
+| `regencies/` | 19 | Regency types and succession rules |
+| `religion_groups/` | 1 | Religion group definitions |
+| `religions/` | 29 | Religion definitions and mechanics |
+| `religious_aspects/` | 19 | Religious aspects and bonuses |
+| `religious_factions/` | 2 | Religious faction definitions |
+| `religious_figures/` | 3 | Religious figure definitions |
+| `religious_focuses/` | 2 | Religious focus definitions |
+| `religious_order_callings/` | 4 | Religious order callings |
+| `religious_order_types/` | 2 | Religious order types |
+| `religious_order_zeal_modifiers/` | 1 | Zeal modifiers for religious orders |
+| `religious_schools/` | 6 | Religious school definitions |
+| `resolutions/` | 25 | International organization resolutions |
+| `rival_criteria/` | 2 | Rival selection criteria |
+| `road_types/` | 2 | Road type definitions |
+| `script_values/` | 33 | Named numeric script values |
+| `scriptable_hints/` | 2 | Scriptable hint definitions |
+| `scripted_country_names/` | 1 | Scripted country name rules |
+| `scripted_diplomatic_objectives/` | 5 | Scripted diplomatic objectives |
+| `scripted_effects/` | 25 | Reusable scripted effects |
+| `scripted_geography/` | 9 | Scripted geography regions |
+| `scripted_guis/` | 2 | Scripted GUI definitions |
+| `scripted_lists/` | 3 | Scripted lists for characters, countries, and religions |
+| `scripted_modifiers/` | 1 | Scripted modifier definitions |
+| `scripted_relations/` | 38 | Scripted diplomatic relation types |
+| `scripted_rules/` | 1 | Scripted rule definitions |
+| `scripted_triggers/` | 32 | Reusable scripted triggers |
+| `situations/` | 23 | Situation definitions and monthly effects |
+| `societal_values/` | 1 | Societal value definitions |
+| `subject_military_stances/` | 2 | Military stances for subjects |
+| `subject_types/` | 19 | Subject type definitions and rules |
+| `tests/` | 6 | Vanilla scenario and AI tests |
+| `topography/` | 1 | Topography definitions and combat modifiers |
+| `town_rights/` | 12 | Town rights definitions by age |
+| `town_setups/` | 1 | Town setup definitions |
+| `trait_flavor/` | 1 | Trait flavor text definitions |
+| `traits/` | 10 | Ruler, general, admiral, artist, and explorer traits |
+| `trigger_localization/` | 47 | Tooltip text for triggers |
+| `tutorial_lesson_chains/` | 2 | Tutorial lesson chain definitions |
+| `tutorial_lessons/` | 5 | Tutorial lesson definitions |
+| `unit_abilities/` | 18 | Unit abilities and their effects |
+| `unit_categories/` | 11 | Unit category definitions |
+| `unit_families/` | 3 | Unit family definitions |
+| `unit_formation_preference/` | 3 | Army and navy formation preferences |
+| `unit_types/` | 32 | Unit types by age and culture |
+| `vegetation/` | 1 | Vegetation definitions and modifiers |
+| `wargoals/` | 2 | War goal definitions |
 
 Total: 133 subfolders, 2034 files.
 
