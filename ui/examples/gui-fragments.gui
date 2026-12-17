@@ -1,4 +1,6 @@
-# GUI sample fragments.
+﻿# GUI sample fragments.
+# This file is a set of fragments, not a complete GUI file.
+# Move each block into the correct window or types block.
 # Patch: EU5 1.4.10 (build 27086590).
 # Path: in_game/gui/zz_mymod_windows.gui
 # Encoding: UTF-8 with BOM.

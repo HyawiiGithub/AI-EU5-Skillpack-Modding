@@ -1,4 +1,5 @@
-# Scripted GUI definition sample.
+﻿# Scripted GUI definition sample.
+# Define zz_mymod_treasury_threshold in common/script_values.
 # Patch: EU5 1.4.10 (build 27086590).
 # Path: in_game/common/scripted_guis/zz_mymod_scripted_guis.txt
 # Encoding: UTF-8 with BOM.

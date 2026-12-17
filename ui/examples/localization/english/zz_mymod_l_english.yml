@@ -1,4 +1,5 @@
-# Localization sample.
+﻿# Localization sample.
+# Keys are samples; keep only the keys your mod uses.
 # Patch: EU5 1.4.10 (build 27086590).
 # Path: in_game/localization/english/zz_mymod_l_english.yml
 # Encoding: UTF-8 with BOM.
