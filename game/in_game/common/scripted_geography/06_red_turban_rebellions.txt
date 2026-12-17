@@ -1,0 +1,253 @@
+﻿rtr_CSO_spawn_geography = {
+	province_definition = {
+		bozhou_nanzhili_province
+		suzhou_north_province
+		xuzhou_province
+		guide_province
+		shanzhou_shandong_province
+		tengzhou_province
+		caozhou_province
+		yingzhou_province
+		chenzhou_henan_province
+		suizhou_henan_province
+		runing_province
+		jining_province
+		dongping_province
+		puzhou_province
+		kaizhou_province
+	}
+	location = {
+		qixian
+		taikang
+	}
+}
+
+rtr_CTW_spawn_geography = {
+	province_definition = {
+		hanyang_province
+		dean_province
+		huangzhou_province
+		luan_nanzhili_province
+		guangzhou_henan_province
+		xinyang_province
+		suizhou_province
+		anlu_province
+		jingmen_province
+		mianyang_province
+		jingzhou_province
+		lizhou_province
+		yiling_province
+		xiangyang_province
+		fangzhou_province
+		guizhou_huguang_province
+	}
+	location = {
+		rongmei
+		wufeng
+		huarong
+	}
+}
+
+rtr_CHE_spawn_geography = {
+	province_definition = {
+		jiujiang_province
+		wuchang_province
+		xingguo_province
+		ningzhou_province
+		nankang_province
+		nanchang_province
+		fuzhou_jiangxi_province
+		linjiang_province
+		ruizhou_province
+		yuanzhou_province
+		yuezhou_province
+		raozhou_province
+		guangxin_province
+		jianchang_province
+		huizhou_province
+		chizhou_province
+		anqing_province
+		quzhou_province
+		yanzhou_province
+	}
+	location = {
+		yongan_youzhou
+		liuyang
+		liling
+		changsha
+		xiangyin
+	}
+}
+
+rtr_WUU_spawn_geography = {
+	province_definition = {
+		gaoyou_province
+		yangzhou_province
+		taizhou_nanzhili_province
+		tongzhou_province
+		suzhou_province
+		songjiang_province
+		jiaxing_province
+		huaian_province
+	}
+	location = {
+		jiangyin
+		wuxi
+		tianchang
+		xuyi
+		haining
+		hangzhou
+		xiaoshan
+		fuyang_hangzhou
+	}
+}
+
+rtr_CFN_spawn_geography = {
+	province_definition = {
+		wenzhou_province
+		taizhou_province
+		ningbo_province
+		funing_province
+		jianning_province
+		chuzhou_zhejiang_province
+		jinhua_province
+		shaoxing_province
+	}
+}
+
+rtr_CMO_spawn_geography = {
+	province_definition = {
+		qingzhou_province
+		laizhou_province
+		jiaozhou_province
+		mizhou_province
+		juzhou_province
+		jinan_province
+		taian_province
+		yanzhou_shandong_province
+	}
+}
+
+rtr_CXI_spawn_geography = {
+	province_definition = {
+		chongqing_province
+		fuzhou_sichuan_province
+		zhongzhou_province
+		guangan_province
+		shunqing_province
+		baoning_province
+		guangyuan_province
+		jianzhou_province
+		tongchuan_province
+		suining_province
+		hezhou_sichuan_province
+		changzhou_sichuan_province
+		luzhou_sichuan_province
+		xuzhou_sichuan_province
+		jiading_province
+		jianzhou_west_province
+		chengdu_province
+		meizhou_province
+		qiongzhou_sichuan_province
+		pengzhou_province
+		hanzhou_province
+	}
+}
+
+rtr_CGU_spawn_geography = {
+	province_definition = {
+		fengyang_province
+		chuzhou_province
+		luzhou_province
+		shouzhou_province
+		sizhou_province
+		pizhou_province
+	}
+}
+
+rtr_MNG_spawn_geography = {
+	province_definition = {
+		yingtian_province
+		zhenjiang_province
+		changzhou_province
+		huzhou_province
+		hangzhou_province
+		ningguo_province
+		guangde_province
+		taiping_province
+		he_province
+	}
+}
+
+rtr_CNP_spawn_geography = {
+	province_definition = {
+		yanping_province
+		fuzhou_province
+		xinghua_province
+		quanzhou_province
+		zhangzhou_province
+		tingzhou_province
+		chaozhou_province
+	}
+}
+
+rtr_CDN_spawn_geography = {
+	province_definition = {
+		dongguan_province
+		panyu_province
+		guangzhou_province
+		huizhou_guangdong_province
+		zhaoqing_province
+		xinhui_province
+		nanen_province
+		deqing_province
+		gaozhou_province
+		huazhou_province
+		leizhou_province
+	}
+}
+
+rtr_CSI_spawn_geography = {
+	province_definition = {
+		xian_province
+		qianzhou_province
+		fengxiang_province
+		fengzhou_province
+		hanzhong_province
+		yangzhou_shaanxi_province
+		xingan_province
+		shangzhou_province
+		huazhou_shaanxi_province
+		junzhou_province
+	}
+}
+
+rtr_CKO_spawn_geography = {
+	province_definition = {
+		kaifeng_province
+		zhengzhou_province
+		huaiqing_province
+		daming_province
+		weihui_province
+		zhangde_province
+		cizhou_province
+		guangping_province
+		shunde_province
+		zhaozhou_province
+		zhending_province
+		dingzhou_province
+		baoding_province
+	}
+	area = {
+		shanxi_area
+	}
+}
+
+rtr_CNA_spawn_geography = {
+	province_definition = {
+		liaoyang_province
+		jinzhou_province
+		guangning_province
+		yizhou_liaodong_province
+	}
+}

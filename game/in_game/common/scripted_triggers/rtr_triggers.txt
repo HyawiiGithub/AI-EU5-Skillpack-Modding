@@ -1,0 +1,27 @@
+﻿rtr_preview_pending = {
+	OR = {
+		NOT = { has_had_situation = { situation = situation:red_turban_rebellions } }
+		AND = {
+			is_situation_active = situation:red_turban_rebellions
+			c:CHI ?= { has_variable = $flag$ }
+		}
+	}
+}
+
+rtr_warlord_preview_location = {
+	owner ?= c:CHI
+	NOT = { country_exists = c:$tag$ }
+	rtr_preview_pending = { flag = rtr_release_tag_$tag$ }
+	c:CHI ?= { owns = location:$seat$ }
+	location:$seat$ = { is_capital = no }
+	is_in_scripted_geography = scripted_geography:rtr_$tag$_spawn_geography
+}
+
+rtr_jurchen_preview_location = {
+	owner ?= c:CHI
+	dominant_culture = culture:jurchen_culture
+	NOT = { dominant_culture = c:CHI.culture }
+	province != c:CHI.capital.province
+	NOT = { any_nomad_countries_in_location = { count > 0 } }
+	rtr_preview_pending = { flag = rtr_release_jurchen_culture }
+}

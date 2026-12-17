@@ -1,0 +1,13 @@
+﻿ambrosian_republic_sforza_monarchy_effect = {
+	change_government_type = government_type:monarchy
+	remove_reform = government_reform:ambrosian_republic_reform
+	add_legitimacy = legitimacy_ultimate_bonus
+	add_stability = stability_extreme_bonus
+	if = {
+		limit = {
+			character:mlo_sforza_script ?= { is_alive = yes }
+			NOT = { ruler ?= character:mlo_sforza_script }
+		}
+		set_new_ruler = character:mlo_sforza_script
+	}
+}

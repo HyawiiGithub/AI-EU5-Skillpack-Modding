@@ -1,0 +1,558 @@
+situation_panel = {
+
+	##################################### TOP HEADER #####################################
+
+	blockoverride "situation_header_left" {
+		vbox = {
+			layoutpolicy_horizontal = expanding
+			spacing = 20
+			widget = {
+				layoutpolicy_horizontal = expanding
+				
+				size = { -1 39 }
+				hbox = {
+					ignoreinvisible = yes
+					widget = {
+						using = bg_paper_card_fancy
+						blockoverride "card_color" {
+							modify_texture = {
+								using = color_dark_brown_texture
+							}
+						}
+						layoutpolicy_horizontal = expanding
+						size = { -1 31 }
+						hbox = {
+							spacing = 5
+							icon = {
+								name = "type_icon"
+								texture = "[GetReligionIcon(GetReligionByKey('lutheran').Self)]"
+								tooltipwidget = {
+									ContextualTooltipType = {
+										blockoverride "title_icon" {
+											icon = {
+												using = tooltip_title_icon_size
+												texture = "[GetReligionIcon(GetReligionByKey('lutheran').Self)]"
+											}
+										}
+										
+										blockoverride "title_text" {
+											text = "[GetReligionByKey('lutheran').GetNameWithNoTooltip]"
+										}
+															
+										blockoverride "concept_link" {
+											text = [religion|E]
+										}
+										blockoverride "tooltip_content" {
+											TooltipTextBlock = {
+												blockoverride "text" {
+													text = "[GetReligionByKey('lutheran').GetTooltip]"
+												}
+											}
+										}
+									}
+								}
+								size = { 32 32 }
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	blockoverride "situation_header_right" {
+		vbox = {
+			layoutpolicy_horizontal = expanding
+			spacing = 20
+			widget = {
+				layoutpolicy_horizontal = expanding
+				
+				size = { -1 39 }
+				hbox = {
+					ignoreinvisible = yes
+					widget = {
+						using = bg_paper_card_fancy
+						blockoverride "card_color" {
+							modify_texture = {
+								using = color_dark_brown_texture
+							}
+						}
+						layoutpolicy_horizontal = expanding
+						size = { -1 31 }
+						hbox = {
+							spacing = 5
+							icon = {
+								name = "type_icon"
+								texture = "[GetReligionIcon(GetReligionByKey('calvinist').Self)]"
+								tooltipwidget = {
+									ContextualTooltipType = {
+										blockoverride "title_icon" {
+											icon = {
+												using = tooltip_title_icon_size
+												texture = "[GetReligionIcon(GetReligionByKey('calvinist').Self)]"
+											}
+										}
+										
+										blockoverride "title_text" {
+											text = "[GetReligionByKey('calvinist').GetNameWithNoTooltip]"
+										}
+															
+										blockoverride "concept_link" {
+											text = [religion|E]
+										}
+										blockoverride "tooltip_content" {
+											TooltipTextBlock = {
+												blockoverride "text" {
+													text = "[GetReligionByKey('calvinist').GetTooltip]"
+												}
+											}
+										}
+									}
+								}
+								size = { 32 32 }
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	##################################### MAIN IMAGE #####################################
+
+	blockoverride "situation_panel_image" {
+		using = one_country_header_template
+
+		blockoverride "CountryContext" {
+			datacontext = "[GetUniqueInternationalOrganization('catholic_church').GetLeaderCountry]"
+		}
+		# blockoverride "history_button_anchor" {}
+		blockoverride "character_portrait_anchor" {
+			parentanchor = bottom|left
+		}
+		blockoverride "character_religion_visibility" {
+			visible = no
+		}
+		blockoverride "character_name_maximumsize" {
+			maximumsize = { 270 -1 }
+		}
+		blockoverride "country_header_extra" {
+			icon = {
+				parentanchor = top|hcenter
+				texture = "gfx/interface/great_powers/banner_rank.dds"
+				texture_density = 2
+				size = { 65 40 }
+
+				icon = {
+					name = "type_icon"
+					parentanchor = center
+					texture = "[GetReligionIcon(GetReligionByKey('catholic').Self)]"
+					tooltipwidget = {
+						ContextualTooltipType = {
+							blockoverride "title_icon" {
+								icon = {
+									using = tooltip_title_icon_size
+									texture = "[GetReligionIcon(GetReligionByKey('catholic').Self)]"
+								}
+							}
+							
+							blockoverride "title_text" {
+								text = "[GetReligionByKey('catholic').GetNameWithNoTooltip]"
+							}
+												
+							blockoverride "concept_link" {
+								text = [religion|E]
+							}
+							blockoverride "tooltip_content" {
+								TooltipTextBlock = {
+									blockoverride "text" {
+										text = "[GetReligionByKey('catholic').GetTooltip]"
+									}
+								}
+							}
+						}
+					}
+					size = { 32 32 }
+				}
+			}
+		}
+	}
+
+	##################################### TAB NAME #####################################
+
+	##################################### SUBHEADER #####################################
+
+	# Default
+	blockoverride "situation_subheader_content" {}
+
+	##################################### MAIN CONTENT #####################################
+	# End Requirements
+	blockoverride "situation_panel_outcome_hint" {
+		action_tooltip = {
+			title = "OPEN_HINT"
+			on_action = "[OpenLateralViewWithParams('hints', 'selected_hint = hint_council_of_trent')]"
+		}
+	}
+
+	blockoverride "situation_panel_main_content" {
+
+		#Successful Debates and Failed Debates
+		situation_card_common = {
+			blockoverride "common_header_icon_texture" {
+				texture = "[GetUniqueInternationalOrganization('catholic_church').GetIcon]"
+			}
+			blockoverride "common_header_text_full" {
+				text_single = {
+					visible = "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').IsSet]"
+					text = "COUNCIL_OF_TRENT_CURRENT_POLICY_IN_DEBATE"
+				}
+				text_single = {
+					visible = "[Not(SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').IsSet)]"
+					text = "COUNCIL_OF_TRENT_NO_POLICY_IN_DEBATE"
+				}
+			}
+			blockoverride "common_bottom_content" {
+				widget = {
+					layoutpolicy_horizontal = expanding
+					size = { -1 50 }
+
+					text_multi = {
+						margin = {15 0}
+						layoutpolicy_horizontal = expanding
+						max_width = 400
+						autoresize = yes
+						text = "COUNCIL_OF_TRENT_TOOLTIP_HEADER"
+					}
+				}
+			}
+		}
+		#list of countries that already voted
+		situation_side_cards = {
+			visible = "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').IsSet]"
+			blockoverride "left_header_content" {
+				text_single = {
+					text = "COUNCIL_OF_TRENT_FAVOR_POLICY"
+				}
+				header_action_button_left_uber = {
+					size = { 30 30 }
+					blockoverride "button_icon_stretch_sprite" {}
+					blockoverride "header_button_frame_inner" { visible = no }
+					blockoverride "header_button_text_layout" {}
+					blockoverride "header_button_icon_size" { size = { 30 30 } }
+					blockoverride "icon_replace" {
+						icon = {
+							size = { 22 22 }
+							position = { 4 2 }
+							texture = "gfx/interface/icons/international_organizations/law_voting_yes.dds"
+							texture_density = 2
+						}
+					}
+
+					tooltipmeta = {
+						title = "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').GetPolicy.GetNameWithNoTooltip]"
+					}
+					enabled = "[PdxGuiWidget.IsUberButtonEnabled]"
+
+					scripted_action_tooltip = {
+						click_type = left
+						click_mode = confirm
+						action_name = "policy_vote"
+						proposer = "[GetUniqueInternationalOrganization('catholic_church').GetActiveResolutionFromKey('policy_vote').GetProposer]"
+						actor = "[SituationView.GetPlayer]"
+						parameter = {
+							parameter_name = "recipient"
+							parameter_value = "[GetUniqueInternationalOrganization('catholic_church')]"
+						}
+						parameter = {
+							parameter_name = "target"
+							parameter_value = "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').GetPolicy.GetLaw]"
+						}
+						parameter = {
+							parameter_name = "vote"
+							parameter_value = "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').GetPolicy]"
+						}
+					}
+
+					tooltipwidget = {
+						ContextualTooltipType = {
+							blockoverride "title_icon_texture" {
+								texture = "[GetPolicyIcon(SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').GetPolicy.Self)]"
+							}
+							blockoverride "title_text" {
+								text = "[Select_CString(PdxGuiWidget.HasTooltipMetaTitle, PdxGuiWidget.GetTooltipMetaTitle, UIAction.GetTitle)]"
+							}
+							blockoverride "tooltip_content" {
+								TooltipTextBlock = {
+									visible = "[Not(StringIsEmpty(UIAction.GetDescription))]"
+									blockoverride "text" { text = "[UIAction.GetDescription]" }
+								}
+								TooltipTextBlock = {
+									blockoverride "text" {
+										text = "vote_in_election_yes"
+									}
+									blockoverride "textblock_background_tint" {
+										modify_texture = {
+											using = color_light_green_texture
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+			blockoverride "left_bottom_content" {
+				scrollarea = {
+					layoutpolicy_horizontal = expanding
+					size = { -1 150 }
+					scrollbarpolicy_horizontal = always_off
+					scrollbar_vertical = {
+						using = Scrollbar_Vertical
+					}
+					scrollwidget = {
+						dynamicgridbox = {
+							layoutpolicy_horizontal = expanding
+							flipdirection = yes
+							position = {10 10}
+							datamodel_wrap = 5
+							maxhorizontalslots = 12	
+							datamodel = "[GetGlobalList('council_of_trent_voting_for_debate')]"
+							item = {
+								country_flag_small = {
+									datacontext = "[Scope.GetCountry]"
+									tooltipwidget = {
+										using = CountryTooltip
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+			blockoverride "right_header_content" {
+				text_single = {
+					text = "COUNCIL_OF_TRENT_REJECT_POLICY"
+				}
+				header_action_button_left_uber = {
+					size = { 30 30 }
+					blockoverride "button_icon_stretch_sprite" {}
+					blockoverride "header_button_frame_inner" { visible = no }
+					blockoverride "header_button_text_layout" {}
+					blockoverride "header_button_icon_size" { size = { 30 30 } }
+					blockoverride "icon_replace" {
+						icon = {
+							size = { 22 22 }
+							position = { 4 2 }
+							texture = "gfx/interface/icons/international_organizations/law_voting_no.dds"
+							texture_density = 2
+						}
+					}
+
+					tooltipmeta = {
+						title = "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').GetPolicy.GetLaw.GetNameWithNoTooltip]"
+					}
+					enabled = "[PdxGuiWidget.IsUberButtonEnabled]"
+
+					scripted_action_tooltip = {
+						click_type = left
+						click_mode = confirm
+						action_name = "policy_vote"
+						proposer = "[GetUniqueInternationalOrganization('catholic_church').GetActiveResolutionFromKey('policy_vote').GetProposer]"
+						actor = "[SituationView.GetPlayer]"
+						parameter = {
+							parameter_name = "recipient"
+							parameter_value = "[GetUniqueInternationalOrganization('catholic_church')]"
+						}
+						parameter = {
+							parameter_name = "target"
+							parameter_value = "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').GetPolicy.GetLaw]"
+						}
+						parameter = {
+							parameter_name = "vote"
+							parameter_value = "[GetUniqueInternationalOrganization('catholic_church').GetPolicyForLaw(SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').GetPolicy.GetLaw.Self)]"
+						}
+					}
+
+					tooltipwidget = {
+						ContextualTooltipType = {
+							blockoverride "title_icon_texture" {
+								texture = "[GetLawIcon(SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').GetPolicy.GetLaw.Self)]"
+							}
+							blockoverride "title_text" {
+								text = "[Select_CString(PdxGuiWidget.HasTooltipMetaTitle, PdxGuiWidget.GetTooltipMetaTitle, UIAction.GetTitle)]"
+							}
+							blockoverride "tooltip_content" {
+								TooltipTextBlock = {
+									visible = "[Not(StringIsEmpty(UIAction.GetDescription))]"
+									blockoverride "text" { text = "[UIAction.GetDescription]" }
+								}
+							}
+						}
+					}
+				}
+			}
+			blockoverride "right_bottom_content" {
+				scrollarea = {
+					layoutpolicy_horizontal = expanding
+					size = { -1 150 }
+					scrollbarpolicy_horizontal = always_off
+					scrollbar_vertical = {
+						using = Scrollbar_Vertical
+					}
+					scrollwidget = {
+						dynamicgridbox = {
+							layoutpolicy_horizontal = expanding
+							flipdirection = yes
+							position = {10 10}
+							datamodel_wrap = 5
+							maxhorizontalslots = 12
+							datamodel = "[GetGlobalList('council_of_trent_voting_against_debate')]"
+							item = {
+								country_flag_small = {
+									datacontext = "[Scope.GetCountry]"
+									tooltipwidget = {
+										using = CountryTooltip
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+
+		#list of countries who have not yet voted
+		situation_card_common = {
+			visible = "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').IsSet]"
+			blockoverride "common_header_icon_texture" {
+				texture = "[GetUniqueInternationalOrganization('catholic_church').GetIcon]"
+			}
+			blockoverride "common_header_text" {
+				text = "COUNCIL_OF_TRENT_HAS_YET_TO_VOTE"
+			}
+			blockoverride "common_header_extra_right" {
+				header_action_button_left_uber = {
+					size = { 30 30 }
+					blockoverride "button_icon_stretch_sprite" {}
+					blockoverride "header_button_frame_inner" { visible = no }
+					blockoverride "header_button_text_layout" {}
+					blockoverride "header_button_icon_size" { size = { 30 30 } }
+					blockoverride "icon_replace" {
+						icon = {
+							size = { 22 22 }
+							position = { 4 2 }
+							texture = "gfx/interface/icons/international_organizations/law_voting.dds"
+							texture_density = 2
+						}
+					}
+
+					tooltipmeta = {
+						title = "council_of_trent_withdraw_vote"
+					}
+					enabled = "[PdxGuiWidget.IsUberButtonEnabled]"
+
+					scripted_action_tooltip = {
+						click_type = left
+						click_mode = single
+						action_name = "council_of_trent_withdraw_vote"
+						actor = "[SituationView.GetPlayer]"
+						parameter = {
+							parameter_name = "recipient"
+							parameter_value = "[GetUniqueInternationalOrganization('catholic_church')]"
+						}
+					}
+
+					tooltipwidget = {
+						ContextualTooltipType = {
+							blockoverride "title_icon_texture" {
+								texture = "gfx/interface/icons/international_organizations/law_voting.dds"
+							}
+							blockoverride "title_text" {
+								text = "[Select_CString(PdxGuiWidget.HasTooltipMetaTitle, PdxGuiWidget.GetTooltipMetaTitle, UIAction.GetTitle)]"
+							}
+							blockoverride "tooltip_content" {
+								TooltipTextBlock = {
+									visible = "[Not(StringIsEmpty(UIAction.GetDescription))]"
+									blockoverride "text" { text = "[UIAction.GetDescription]" }
+								}
+							}
+						}
+					}
+				}
+			}
+			blockoverride "common_bottom_content" {
+				scrollarea = {
+					layoutpolicy_horizontal = expanding
+					size = { -1 150 }
+					scrollbarpolicy_horizontal = always_off
+					scrollbar_vertical = {
+						using = Scrollbar_Vertical
+					}
+					scrollwidget = {
+						dynamicgridbox = {
+							layoutpolicy_horizontal = expanding
+							flipdirection = yes
+							position = {10 10}
+							datamodel_wrap = 11
+							maxhorizontalslots = 12
+							datamodel = "[GetGlobalList('council_of_trent_unvoters')]"
+							item = {
+								country_flag_small = {
+									datacontext = "[Scope.GetCountry]"
+									tooltipwidget = {
+										using = CountryTooltip
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+
+		#no current debate
+		situation_card_one_line = {
+			visible = "[Not(SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').IsSet)]"
+			blockoverride "header_icon" {
+				texture = "gfx/interface/icons/situations/council_of_trent.dds"
+			}
+			blockoverride "header_text" {
+				text = "NO_DEBATE_CURRENTLY_ACTIVE_TITLE"
+			}
+		}
+
+		#list of laws
+		vbox = {
+			using = layoutpolicy_expanding
+			visible = "[And(SituationView.HasLaws, Not(SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('council_of_trent_current_debate').IsSet))]"
+			using = bg_dark_paper_card
+			filtered_sorted_list = {
+				datacontext = "[SituationView.GetLawCategoriesSortSearch]"
+				blockoverride "scroll_list_is_empty" {
+					visible = "[IsDataModelEmpty(SituationView.GetLawCategories)]"
+				}
+				blockoverride "scroll_list_is_empty_text" {
+					text = "LAWS_SCROLL_LIST_EMPTY"
+				}
+				blockoverride "scroll_list_layout" {
+					vbox = {
+						vbox = {
+							spacing = 10
+							layoutpolicy_horizontal = expanding
+							datamodel = "[SituationView.GetLawCategories]"
+							item = {
+								using = situation_law_entry
+								blockoverride "card_header" {
+									using = bg_religious_situation_header_secondary
+								}
+							}
+						}
+						expand = {}
+					}
+				}
+			}
+		}
+	}
+
+	# blockoverride "action_group_header" { using = bg_card_header_religion_situation }
+}

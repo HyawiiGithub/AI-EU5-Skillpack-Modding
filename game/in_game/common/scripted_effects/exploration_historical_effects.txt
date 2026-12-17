@@ -1,0 +1,38 @@
+﻿create_christopher_columbus_effect = {
+	create_character = {
+		first_name = name_christopher
+		last_name = Columbus
+		culture = culture:ligurian
+		religion = religion:catholic
+		birth_date = 1451.10.31
+		birth_location = location:genoa
+		trait_category = explorer
+		estate = estate_type:burghers_estate
+		adm = 85
+		dip = 90
+		mil = 85
+		script = christopher_columbus
+		save_scope_as = columbus_scope
+		create_in_limbo = yes
+	}
+	set_global_variable = christopher_columbus_created
+}
+
+create_ferdinand_magellan_effect = {
+	create_character = {
+		estate = estate_type:nobles_estate
+		first_name = name_ferdinand
+		dynasty = dynasty:magellan_dynasty
+		adm = 65
+		dip = 90
+		mil = 80
+		birth_date = 1480.2.4
+		birth_location = location:porto
+		trait_category = explorer
+		female = no
+		save_scope_as = target_character
+		create_in_limbo = yes
+		script = por_magellan
+	}
+	set_global_variable = ferdinand_magellan_created
+}

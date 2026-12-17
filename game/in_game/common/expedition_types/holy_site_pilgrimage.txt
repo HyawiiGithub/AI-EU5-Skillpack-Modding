@@ -1,0 +1,103 @@
+﻿holy_site_pilgrimage_expedition = {
+
+	unique = yes
+	travel_speed = 0.75
+	dynamic_first_waypoint = yes
+	origin = capital
+	category = religious
+	icon = category_religious
+	fail_if_no_leader = yes
+
+	potential = {
+		has_ruler = yes
+		religion = { has_holy_sites = yes }
+		has_variable = pilgrimage_holy_site
+	}
+
+	can_start = {
+		NOT = { has_cooldown = holy_site_pilgrimage_cooldown }
+		ruler ?= { owner = root }
+	}
+
+	leader = {
+		is_ruler = yes
+		is_expedition_leader = no
+		has_exploration = no
+	}
+
+	ai_leader_source_list = {
+		ruler = {
+			add_to_list = source
+		}
+	}
+
+	on_start = {
+		add_cooldown = {
+			type = holy_site_pilgrimage_cooldown
+			years = 5
+		}
+		set_variable = { name = pilgrimage_sites_visited value = 0 }
+		scope:expedition = {
+			if = {
+				limit = { exists = expedition_leader }
+				remove_commander = expedition_leader
+			}
+		}
+		if = {
+			limit = { root.var:pilgrimage_holy_site.location = root.capital }
+			end_expedition = scope:expedition
+		}
+		else = {
+			scope:expedition = {
+				add_new_waypoint = root.var:pilgrimage_holy_site.location
+				add_new_waypoint = root.capital
+			}
+		}
+	}
+
+	on_arrive_to_new_location = {
+		scope:location = {
+			discover_location = root
+		}
+	}
+
+	on_end = {
+		pilgrimage_holy_site_arrival_effect = { site = root.var:pilgrimage_holy_site.location }
+		remove_variable = pilgrimage_holy_site
+		remove_variable = pilgrimage_sites_visited
+		ruler ?= {
+			remove_character_modifier = character_on_pilgrimage
+		}
+	}
+
+	on_fail = {
+		remove_variable = pilgrimage_holy_site
+		remove_variable = pilgrimage_sites_visited
+		scope:expedition = {
+			expedition_leader ?= {
+				remove_character_modifier = character_on_pilgrimage
+			}
+		}
+	}
+
+	ai_chance_to_check = {
+		value = define:NAI|EXPEDITION_DEFAULT_CHANCE_TO_CHECK
+		multiply = 0.2
+		if = {
+			limit = {
+				has_ruler = yes
+				ruler = { 
+					OR = {
+						has_trait = zealot 
+						has_trait = pious
+					}
+				}
+			}
+			multiply = 2
+		}
+	}
+
+	utility = {
+		value = 3
+	}
+}
