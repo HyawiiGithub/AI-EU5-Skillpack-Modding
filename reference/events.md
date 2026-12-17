@@ -83,7 +83,7 @@ Fields:
 - `hidden = yes`: hides the event. The option is picked by AI weight.
 - `interface_lock = no`: prevents the event from pausing the game.
 - `outcome = positive|negative|neutral`: sound cue.
-- `category = situation_event|io_event|disaster_event`: extra graphics and icon.
+- `category = situation_event|io_event|disaster_event`: extra graphics and icon. The Situation and Disaster pages show `category = situation` and `category = disaster`. This is a conflict. Verify the exact category value in `script_docs` for the target patch.
 
 ## Dynamic historical events
 
